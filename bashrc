@@ -70,3 +70,6 @@ export PATH="$HOME/bin:$PATH"
 # ~/bin/lori --short
 
 export PATH="/home/p.chang/.pixi/bin:$PATH"
+
+# scrontab: re-enable killed scron jobs from anywhere
+alias rl='~/librarian/install_scrontab.sh --enable'
