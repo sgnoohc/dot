@@ -94,7 +94,7 @@ Host bcache-1
 Host hpg2
   Hostname hpg2.rc.ufl.edu
   User p.chang
-  Port 2222
+  Port 22
   ControlPath ~/.ssh/cm-%r@%l-%h:%p
   ControlMaster auto
   ControlPersist 24h
@@ -102,7 +102,7 @@ Host hpg2
 Host hpg
   Hostname hpg.rc.ufl.edu
   User p.chang
-  Port 2222
+  Port 22
   ControlPath ~/.ssh/cm-%r@%l-%h:%p
   ControlMaster auto
   ControlPersist 24h
