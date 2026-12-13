@@ -1,0 +1,4 @@
+-- Rex config. The bindings migrated from ~/.tmux.conf were removed so that
+-- ctrl+b, shift+left/right, alt+h/j/k/l, alt+w etc. pass through to tmux
+-- running on remote hosts (e.g. hpg.rc.ufl.edu).
+-- Backup of the migrated bindings: init.lua.tmux-migrated.bak
