@@ -425,7 +425,7 @@ function lorisetupalias() {
   alias scancel-all="scancel -u p.chang && scrontab -l | sed 's/^#DISABLED: //' | scrontab -"
   # Monitor my SLURM job queue
   alias squeue-monitor="monitor 'squeue -u p.chang'"
-  alias jclaude='ANTHROPIC_BASE_URL="http://desktop.coin-skate.ts.net:4000/" ANTHROPIC_API_KEY="sk-sYYpP7TqU8MOrXd7OOYc4Q" claude --model Gemma4'
+  alias jclaude='ANTHROPIC_BASE_URL="http://desktop.coin-skate.ts.net:4000/" ANTHROPIC_API_KEY="$(cat ~/.jclaude_key 2>/dev/null)" claude --model Gemma4'  # key lives in ~/.jclaude_key (not in git)
   # Cancel running jobs older than N hours: scancel-old 24
   function scancel-old() {
       local hours=${1:?"Usage: scancel-old <hours>"}
