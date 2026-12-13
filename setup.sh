@@ -8,7 +8,6 @@ rm -rf .vim; ln -s dot/vim .vim
 rm .ssh/config; ln -s ~/dot/ssh_config .ssh/config
 rm .tmux.conf; ln -s dot/tmux.conf .tmux.conf
 rm .gitconfig; ln -s dot/gitconfig .gitconfig
-rm .zshrc; ln -s dot/zshrc .zshrc
 
 # Rex: link only init.lua so Rex's other files in ~/.config/rex stay out of git
 mkdir -p .config/rex
