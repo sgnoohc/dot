@@ -2,6 +2,11 @@
 
 cd $HOME
 rm .bashrc; ln -s dot/bashrc .bashrc
+# login shells (macOS terminals, ssh on Linux) -> bash_profile -> bashrc.
+# Keep the old one once as .bash_profile.pre-dot.bak; machine-specific bits go
+# in ~/.bash_profile.local (not in git).
+[ -f .bash_profile ] && [ ! -L .bash_profile ] && [ ! -e .bash_profile.pre-dot.bak ] && cp .bash_profile .bash_profile.pre-dot.bak
+rm -f .bash_profile; ln -s dot/bash_profile .bash_profile
 rm .screenrc; ln -s dot/screenrc .screenrc
 rm .vimrc; ln -s dot/vimrc .vimrc
 rm -rf .vim; ln -s dot/vim .vim
