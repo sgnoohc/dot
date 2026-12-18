@@ -64,6 +64,10 @@ export NVM_DIR="$HOME/.nvm"
 # opencode
 export PATH=/home/p.chang/.opencode/bin:$PATH
 export PATH="$HOME/.local/bin:$PATH"
+# Homebrew (macOS-only; no-op on Linux clusters)
+if [ -x /opt/homebrew/bin/brew ]; then
+  eval "$(/opt/homebrew/bin/brew shellenv bash)"
+fi
 export PATH="$HOME/bin:$PATH"
 
 # lori — daily briefing on login
